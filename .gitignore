@@ -1,0 +1,11 @@
+# Local configuration secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
